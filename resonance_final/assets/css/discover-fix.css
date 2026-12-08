@@ -1,0 +1,9 @@
+/* Post-load safeguards and subtle refinements for Discover (header rules live in header.css) */
+.grain,
+#soundfield {
+  pointer-events: none;
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 255, 255, 0.13);
+}

@@ -1,0 +1,78 @@
+{
+  "dataset_name": "Toronto venue reference data",
+  "dataset_version": "1.0",
+  "data_status": "reference",
+  "notice": "Venue names, street addresses and coordinates are included as reference data for the prototype. Confirm details before real-world use.",
+  "venues": [
+    {
+      "venue_id": "venue-history",
+      "name": "History",
+      "address": "1663 Queen Street East, Toronto, ON, Canada",
+      "neighbourhood": "The Beaches",
+      "area": "east",
+      "latitude": 43.6664,
+      "longitude": -79.3218,
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=History+Toronto"
+    },
+    {
+      "venue_id": "venue-danforth",
+      "name": "Danforth Music Hall",
+      "address": "147 Danforth Avenue, Toronto, ON, Canada",
+      "neighbourhood": "Greektown",
+      "area": "east",
+      "latitude": 43.6804,
+      "longitude": -79.3587,
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Danforth+Music+Hall+Toronto"
+    },
+    {
+      "venue_id": "venue-budweiser",
+      "name": "Budweiser Stage",
+      "address": "909 Lake Shore Boulevard West, Toronto, ON, Canada",
+      "neighbourhood": "Ontario Place",
+      "area": "west",
+      "latitude": 43.6275,
+      "longitude": -79.4205,
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Budweiser+Stage+Toronto"
+    },
+    {
+      "venue_id": "venue-massey",
+      "name": "Massey Hall",
+      "address": "178 Victoria Street, Toronto, ON, Canada",
+      "neighbourhood": "Downtown",
+      "area": "downtown",
+      "latitude": 43.6535,
+      "longitude": -79.3789,
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Massey+Hall+Toronto"
+    },
+    {
+      "venue_id": "venue-opera",
+      "name": "The Opera House",
+      "address": "735 Queen Street East, Toronto, ON, Canada",
+      "neighbourhood": "Leslieville",
+      "area": "east",
+      "latitude": 43.6595,
+      "longitude": -79.3467,
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=The+Opera+House+Toronto"
+    },
+    {
+      "venue_id": "venue-coca-cola",
+      "name": "Coca-Cola Coliseum",
+      "address": "45 Manitoba Drive, Toronto, ON, Canada",
+      "neighbourhood": "Exhibition Place",
+      "area": "west",
+      "latitude": 43.6354,
+      "longitude": -79.4186,
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Coca-Cola+Coliseum+Toronto"
+    },
+    {
+      "venue_id": "venue-phoenix",
+      "name": "Phoenix Concert Theatre",
+      "address": "410 Sherbourne Street, Toronto, ON, Canada",
+      "neighbourhood": "Garden District",
+      "area": "downtown",
+      "latitude": 43.6631,
+      "longitude": -79.3692,
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Phoenix+Concert+Theatre+Toronto"
+    }
+  ]
+}

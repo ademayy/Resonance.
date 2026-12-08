@@ -1,0 +1,39 @@
+{
+  "profile_name": "Indie / Alternative listener",
+  "profile_type": "prototype_preferences",
+  "description": "A user-editable preference profile used to demonstrate transparent event matching. It is not connected to Spotify or a streaming account.",
+  "preferred_genres": [
+    {
+      "genre": "Indie Pop",
+      "weight": 1.0
+    },
+    {
+      "genre": "Indie Rock",
+      "weight": 0.95
+    },
+    {
+      "genre": "Alternative Rock",
+      "weight": 0.9
+    },
+    {
+      "genre": "Electronic",
+      "weight": 0.65
+    },
+    {
+      "genre": "Synthwave",
+      "weight": 0.65
+    },
+    {
+      "genre": "Psychedelic Soul",
+      "weight": 0.55
+    },
+    {
+      "genre": "R&B",
+      "weight": 0.4
+    },
+    {
+      "genre": "Hip-Hop",
+      "weight": 0.35
+    }
+  ]
+}

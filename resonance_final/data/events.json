@@ -1,0 +1,104 @@
+{
+  "dataset_name": "Resonance Toronto concert discovery prototype",
+  "dataset_version": "1.0",
+  "data_status": "illustrative",
+  "notice": "These records are illustrative prototype examples, not verified upcoming concerts or ticket availability. Replace them with researched event listings before presenting them as real events.",
+  "events": [
+    {
+      "id": "evt-001",
+      "event_name": "The Midnight — Toronto Tour Stop",
+      "artist": "The Midnight",
+      "venue_id": "venue-history",
+      "date": "2027-02-15",
+      "time": "20:00",
+      "genre": "Synthwave",
+      "ticket_search": "The Midnight Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    },
+    {
+      "id": "evt-002",
+      "event_name": "Men I Trust — Live in Toronto",
+      "artist": "Men I Trust",
+      "venue_id": "venue-danforth",
+      "date": "2027-02-22",
+      "time": "19:00",
+      "genre": "Indie Pop",
+      "ticket_search": "Men I Trust Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    },
+    {
+      "id": "evt-003",
+      "event_name": "The National — Live",
+      "artist": "The National",
+      "venue_id": "venue-budweiser",
+      "date": "2027-03-03",
+      "time": "19:30",
+      "genre": "Alternative Rock",
+      "ticket_search": "The National Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    },
+    {
+      "id": "evt-004",
+      "event_name": "Japanese Breakfast — Tour",
+      "artist": "Japanese Breakfast",
+      "venue_id": "venue-massey",
+      "date": "2027-03-12",
+      "time": "20:00",
+      "genre": "Indie Rock",
+      "ticket_search": "Japanese Breakfast Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    },
+    {
+      "id": "evt-005",
+      "event_name": "Khruangbin — Live in Concert",
+      "artist": "Khruangbin",
+      "venue_id": "venue-opera",
+      "date": "2027-03-20",
+      "time": "20:00",
+      "genre": "Psychedelic Soul",
+      "ticket_search": "Khruangbin Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    },
+    {
+      "id": "evt-006",
+      "event_name": "Alvvays — Toronto",
+      "artist": "Alvvays",
+      "venue_id": "venue-history",
+      "date": "2027-04-02",
+      "time": "19:30",
+      "genre": "Indie Pop",
+      "ticket_search": "Alvvays Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    },
+    {
+      "id": "evt-007",
+      "event_name": "Metric — Live",
+      "artist": "Metric",
+      "venue_id": "venue-coca-cola",
+      "date": "2027-04-10",
+      "time": "19:00",
+      "genre": "Alternative Rock",
+      "ticket_search": "Metric Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    },
+    {
+      "id": "evt-008",
+      "event_name": "Men I Trust — Late Show",
+      "artist": "Men I Trust",
+      "venue_id": "venue-phoenix",
+      "date": "2027-04-17",
+      "time": "20:00",
+      "genre": "Indie Pop",
+      "ticket_search": "Men I Trust Toronto",
+      "price_note": "Check ticket provider",
+      "event_status": "illustrative"
+    }
+  ]
+}

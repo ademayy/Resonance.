@@ -1,0 +1,181 @@
+/* Shared seamless header across index.php and discover.php */
+.site-header {
+  position: relative;
+  z-index: 10;
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  padding: 20px clamp(20px, 3vw, 40px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.site-header .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #edf0e9;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-header .wordmark-icon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.site-header .wordmark-icon svg {
+  width: 36px;
+  height: 36px;
+  display: block;
+  fill: none;
+  stroke: #a8c6b3;
+  stroke-width: 1.5;
+}
+
+.site-header .wordmark-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  line-height: 1.05;
+}
+
+.site-header .wordmark-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.9px;
+  color: #edf0e9;
+}
+
+.site-header .wordmark .period {
+  color: #d29a78;
+}
+
+.site-header .wordmark small {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #9da9a0;
+  text-transform: uppercase;
+}
+
+.site-header .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.site-header .nav-note,
+.site-header .connection-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #9da9a0;
+  white-space: nowrap;
+}
+
+.site-header .nav-note i,
+.site-header .connection-pill i {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #a8c6b3;
+  box-shadow: 0 0 10px rgba(168, 198, 179, 0.65);
+  flex-shrink: 0;
+}
+
+.site-header .connection-pill.error i {
+  background: #e08e79;
+  box-shadow: 0 0 10px rgba(224, 142, 121, 0.65);
+}
+
+.site-header .nav-enter {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(221, 235, 223, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+  color: #edf0e9;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.site-header .nav-enter:hover {
+  background: #a8c6b3;
+  border-color: #a8c6b3;
+  color: #080d0c;
+}
+
+.site-header .avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(168, 198, 179, 0.35);
+  background: rgba(168, 198, 179, 0.14);
+  color: #a8c6b3;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.site-header .avatar:hover {
+  transform: scale(1.06);
+  background: rgba(168, 198, 179, 0.24);
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    padding: 16px 18px;
+    gap: 12px;
+  }
+
+  .site-header .wordmark-name {
+    font-size: 21px;
+  }
+
+  .site-header .nav-note,
+  .site-header .connection-pill {
+    display: none;
+  }
+
+  .site-header .nav-enter {
+    padding: 9px 12px;
+    gap: 8px;
+    font-size: 9px;
+  }
+}
