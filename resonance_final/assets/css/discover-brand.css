@@ -1,4 +1,3 @@
-/* Unified Dark Obsidian + Sage Fluid Glassmorphic Theme for Discover */
 :root {
   --bg-obsidian: #080d0c;
   --glass-bg: rgba(16, 22, 20, 0.7);
@@ -52,7 +51,6 @@ body.discover-page {
   color: var(--sage-accent);
 }
 
-/* Area filter tabs neatly inside the feed panel */
 .nav-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -243,7 +241,6 @@ body.discover-page {
   box-shadow: inset 0 0 44px rgba(8, 13, 12, 0.55);
 }
 
-/* Native MapLibre GL JS dark vector map & glassmorphic controls */
 #map .maplibregl-map,
 #map .maplibregl-canvas {
   border-radius: 18px;
