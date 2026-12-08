@@ -44,7 +44,6 @@ function calculateMatch(string $genre, array $profile): int {
         }
     }
 
-    // Transparent prototype score: genre match weight mapped to a 65–98 range.
     return (int)round(65 + ($bestWeight * 33));
 }
 
