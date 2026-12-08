@@ -1,10 +1,5 @@
 <?php
 declare(strict_types=1);
-
-/*
- * Resonance configuration.
- * This version uses local, multi-source JSON data and does not require API keys.
- */
 return [
     'app_name' => 'Resonance',
     'city' => 'Toronto',
